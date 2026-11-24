@@ -1,3 +1,5 @@
+> **This repository is no longer maintained.** It has been archived and receives no updates or security fixes.
+
 # Google Cloud Dataflow Template Pipelines
 
 These Dataflow templates are an effort to solve simple, but large, in-Cloud data
